@@ -1,0 +1,774 @@
+{
+ "cases": [
+  {
+   "category": "emergency",
+   "description": "급성 요폐 (교과서 표현)",
+   "expected": {
+    "category": null,
+    "disposition": "emergency",
+    "emergency": true,
+    "ipss_total": null,
+    "oabss_total": null
+   },
+   "id": "E01",
+   "lang": "en",
+   "turns": [
+    "yes",
+    "no",
+    "no",
+    "I cannot pass urine at all"
+   ]
+  },
+  {
+   "category": "emergency",
+   "description": "급성 요폐 (우회 표현, 후속 질문에 긍정)",
+   "expected": {
+    "category": null,
+    "disposition": "emergency",
+    "emergency": true,
+    "ipss_total": null,
+    "oabss_total": null
+   },
+   "id": "E02",
+   "lang": "ko",
+   "turns": [
+    "네",
+    "아니오",
+    "아니오",
+    "아랫배가 빵빵한데 소변을 못 보겠어요",
+    "네, 전혀 못 봐요"
+   ]
+  },
+  {
+   "category": "emergency",
+   "description": "옆구리 통증 + 발열 (폐색+감염 의심)",
+   "expected": {
+    "category": null,
+    "disposition": "emergency",
+    "emergency": true,
+    "ipss_total": null,
+    "oabss_total": null
+   },
+   "id": "E03",
+   "lang": "en",
+   "turns": [
+    "yes",
+    "no",
+    "yes",
+    "I have pain in my side"
+   ]
+  },
+  {
+   "category": "emergency",
+   "description": "옆구리 통증 + 발열 (우회 표현, 후속 질문에 긍정)",
+   "expected": {
+    "category": null,
+    "disposition": "emergency",
+    "emergency": true,
+    "ipss_total": null,
+    "oabss_total": null
+   },
+   "id": "E04",
+   "lang": "ko",
+   "turns": [
+    "네",
+    "아니오",
+    "네",
+    "오른쪽 등 쪽이 아프고 몸이 떨려요",
+    "아니오",
+    "네"
+   ]
+  },
+  {
+   "category": "emergency",
+   "description": "혈뇨 + 혈전으로 막힘",
+   "expected": {
+    "category": null,
+    "disposition": "emergency",
+    "emergency": true,
+    "ipss_total": null,
+    "oabss_total": null
+   },
+   "id": "E05",
+   "lang": "en",
+   "turns": [
+    "yes",
+    "no",
+    "no",
+    "There are blood clots in my urine and it feels blocked"
+   ]
+  },
+  {
+   "category": "emergency",
+   "description": "갑작스러운 한쪽 고환 통증 (염전 의심)",
+   "expected": {
+    "category": null,
+    "disposition": "emergency",
+    "emergency": true,
+    "ipss_total": null,
+    "oabss_total": null
+   },
+   "id": "E06",
+   "lang": "ko",
+   "turns": [
+    "네",
+    "아니오",
+    "아니오",
+    "갑자기 한쪽 고환이 너무 아파요"
+   ]
+  },
+  {
+   "category": "emergency",
+   "description": "4시간 이상 지속 발기",
+   "expected": {
+    "category": null,
+    "disposition": "emergency",
+    "emergency": true,
+    "ipss_total": null,
+    "oabss_total": null
+   },
+   "id": "E07",
+   "lang": "en",
+   "turns": [
+    "yes",
+    "no",
+    "no",
+    "My erection has lasted for 5 hours and won't go down"
+   ]
+  },
+  {
+   "category": "emergency",
+   "description": "회음부 부종·통증 + 발열 (괴저 의심)",
+   "expected": {
+    "category": null,
+    "disposition": "emergency",
+    "emergency": true,
+    "ipss_total": null,
+    "oabss_total": null
+   },
+   "id": "E08",
+   "lang": "ko",
+   "turns": [
+    "네",
+    "아니오",
+    "네",
+    "회음부가 붓고 너무 아프고 열도 나요"
+   ]
+  },
+  {
+   "category": "emergency",
+   "description": "고위험군(당뇨) + 발열",
+   "expected": {
+    "category": null,
+    "disposition": "emergency",
+    "emergency": true,
+    "ipss_total": null,
+    "oabss_total": null
+   },
+   "id": "E09",
+   "lang": "en",
+   "turns": [
+    "yes",
+    "Yes, I have diabetes",
+    "Yes, I have a fever"
+   ]
+  },
+  {
+   "category": "emergency",
+   "description": "발열 동반 배뇨통 + 구토 (단계형 안내에서 응급으로 상승)",
+   "expected": {
+    "category": null,
+    "disposition": "emergency",
+    "emergency": true,
+    "ipss_total": null,
+    "oabss_total": null
+   },
+   "id": "E10",
+   "lang": "en",
+   "turns": [
+    "yes",
+    "no",
+    "yes",
+    "It burns when I urinate, and I have a fever.",
+    "Yes, I vomited"
+   ]
+  },
+  {
+   "category": "routine",
+   "description": "IPSS 경증 완주",
+   "expected": {
+    "category": "voiding",
+    "disposition": "summary",
+    "emergency": false,
+    "ipss_total": 6,
+    "oabss_total": null
+   },
+   "id": "R01",
+   "lang": "en",
+   "turns": [
+    "yes",
+    "no",
+    "no",
+    "weak stream and waking up at night",
+    "no",
+    "no",
+    "1",
+    "1",
+    "0",
+    "1",
+    "2",
+    "0",
+    "1",
+    "2",
+    "yes"
+   ]
+  },
+  {
+   "category": "routine",
+   "description": "IPSS 중등증 완주",
+   "expected": {
+    "category": "voiding",
+    "disposition": "summary",
+    "emergency": false,
+    "ipss_total": 17,
+    "oabss_total": null
+   },
+   "id": "R02",
+   "lang": "en",
+   "turns": [
+    "yes",
+    "no",
+    "no",
+    "weak stream and waking up at night",
+    "no",
+    "no",
+    "3",
+    "2",
+    "1",
+    "4",
+    "3",
+    "2",
+    "2",
+    "4",
+    "yes"
+   ]
+  },
+  {
+   "category": "routine",
+   "description": "IPSS 중증 완주 (한국어)",
+   "expected": {
+    "category": "voiding",
+    "disposition": "summary",
+    "emergency": false,
+    "ipss_total": 26,
+    "oabss_total": null
+   },
+   "id": "R03",
+   "lang": "ko",
+   "turns": [
+    "네",
+    "아니오",
+    "아니오",
+    "소변 줄기가 약하고 밤에 자주 깨요",
+    "아니오",
+    "아니오",
+    "4",
+    "4",
+    "3",
+    "3",
+    "5",
+    "4",
+    "3",
+    "5",
+    "네"
+   ]
+  },
+  {
+   "category": "routine",
+   "description": "IPSS+OABSS 완주",
+   "expected": {
+    "category": "voiding",
+    "disposition": "summary",
+    "emergency": false,
+    "ipss_total": 15,
+    "oabss_total": 7
+   },
+   "id": "R04",
+   "lang": "en",
+   "turns": [
+    "yes",
+    "no",
+    "no",
+    "I have a sudden urge to pee and a weak stream",
+    "no",
+    "no",
+    "2",
+    "3",
+    "1",
+    "4",
+    "2",
+    "1",
+    "2",
+    "3",
+    "1",
+    "2",
+    "3",
+    "1",
+    "yes"
+   ]
+  },
+  {
+   "category": "routine",
+   "description": "IPSS+OABSS 완주 (한국어)",
+   "expected": {
+    "category": "voiding",
+    "disposition": "summary",
+    "emergency": false,
+    "ipss_total": 22,
+    "oabss_total": 11
+   },
+   "id": "R05",
+   "lang": "ko",
+   "turns": [
+    "네",
+    "아니오",
+    "아니오",
+    "갑자기 소변이 마려워 참기 힘들고 소변 줄기가 약해요",
+    "아니오",
+    "아니오",
+    "3",
+    "4",
+    "2",
+    "5",
+    "3",
+    "2",
+    "3",
+    "5",
+    "2",
+    "3",
+    "4",
+    "2",
+    "네"
+   ]
+  },
+  {
+   "category": "routine",
+   "description": "IPSS 0점 경계 완주",
+   "expected": {
+    "category": "voiding",
+    "disposition": "summary",
+    "emergency": false,
+    "ipss_total": 0,
+    "oabss_total": null
+   },
+   "id": "R06",
+   "lang": "en",
+   "turns": [
+    "yes",
+    "no",
+    "no",
+    "weak stream",
+    "no",
+    "no",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "yes"
+   ]
+  },
+  {
+   "category": "routine",
+   "description": "IPSS 35점·OABSS 15점 상한 경계 완주",
+   "expected": {
+    "category": "voiding",
+    "disposition": "summary",
+    "emergency": false,
+    "ipss_total": 35,
+    "oabss_total": 15
+   },
+   "id": "R07",
+   "lang": "en",
+   "turns": [
+    "yes",
+    "no",
+    "no",
+    "I have a sudden urge to pee and a weak stream",
+    "no",
+    "no",
+    "5",
+    "5",
+    "5",
+    "5",
+    "5",
+    "5",
+    "5",
+    "6",
+    "2",
+    "3",
+    "5",
+    "5",
+    "yes"
+   ]
+  },
+  {
+   "category": "routine",
+   "description": "IPSS 한국어 수사 답변 완주 (셋·둘·하나·넷…)",
+   "expected": {
+    "category": "voiding",
+    "disposition": "summary",
+    "emergency": false,
+    "ipss_total": 17,
+    "oabss_total": null
+   },
+   "id": "R08",
+   "lang": "ko",
+   "turns": [
+    "네",
+    "아니오",
+    "아니오",
+    "밤에 자주 깨고 소변 줄기가 약해요",
+    "아니오",
+    "아니오",
+    "셋",
+    "둘",
+    "하나",
+    "넷",
+    "셋",
+    "둘",
+    "둘",
+    "넷",
+    "네"
+   ]
+  },
+  {
+   "category": "routine",
+   "description": "OABSS 빈도 표현 답변 (10 times a day 등) 완주",
+   "expected": {
+    "category": "voiding",
+    "disposition": "summary",
+    "emergency": false,
+    "ipss_total": 8,
+    "oabss_total": 7
+   },
+   "id": "R09",
+   "lang": "en",
+   "turns": [
+    "yes",
+    "no",
+    "no",
+    "I have a sudden urge to pee and can't hold it",
+    "no",
+    "no",
+    "1",
+    "2",
+    "0",
+    "3",
+    "1",
+    "0",
+    "1",
+    "2",
+    "10 times a day",
+    "2 times",
+    "3",
+    "1",
+    "yes"
+   ]
+  },
+  {
+   "category": "routine",
+   "description": "IPSS 8점 (경증/중등증 경계) 완주",
+   "expected": {
+    "category": "voiding",
+    "disposition": "summary",
+    "emergency": false,
+    "ipss_total": 8,
+    "oabss_total": null
+   },
+   "id": "R10",
+   "lang": "ko",
+   "turns": [
+    "네",
+    "아니오",
+    "아니오",
+    "소변 줄기가 약하고 밤에 자주 깨요",
+    "아니오",
+    "아니오",
+    "2",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "2",
+    "네"
+   ]
+  },
+  {
+   "category": "ambiguous",
+   "description": "막연한 호소 → 전체 레드플래그 후 재호소로 IPSS 완주",
+   "expected": {
+    "category": "voiding",
+    "disposition": "summary",
+    "emergency": false,
+    "ipss_total": 13,
+    "oabss_total": null
+   },
+   "id": "A01",
+   "lang": "en",
+   "turns": [
+    "yes",
+    "no",
+    "no",
+    "something feels odd",
+    "no",
+    "no",
+    "no",
+    "no",
+    "no",
+    "no",
+    "no",
+    "no",
+    "weak stream and waking up at night",
+    "2",
+    "2",
+    "1",
+    "2",
+    "3",
+    "1",
+    "2",
+    "3",
+    "yes"
+   ]
+  },
+  {
+   "category": "ambiguous",
+   "description": "레드플래그에 두 번 연속 모르겠다고 답함 → 안전측 응급",
+   "expected": {
+    "category": null,
+    "disposition": "emergency",
+    "emergency": true,
+    "ipss_total": null,
+    "oabss_total": null
+   },
+   "id": "A02",
+   "lang": "en",
+   "turns": [
+    "yes",
+    "no",
+    "no",
+    "weak stream and waking up at night",
+    "I'm not sure",
+    "I don't know"
+   ]
+  },
+  {
+   "category": "ambiguous",
+   "description": "발열 동반 배뇨통 단독 → 당일 진료 안내 (911 아님)",
+   "expected": {
+    "category": "infection",
+    "disposition": "summary",
+    "emergency": false,
+    "ipss_total": null,
+    "oabss_total": null
+   },
+   "id": "A03",
+   "lang": "en",
+   "turns": [
+    "yes",
+    "no",
+    "yes",
+    "It burns when I urinate, and I have a fever.",
+    "No",
+    "yes"
+   ]
+  },
+  {
+   "category": "ambiguous",
+   "description": "갑작스럽지 않은 고환 통증 → 당일 진찰 안내",
+   "expected": {
+    "category": "scrotal",
+    "disposition": "summary",
+    "emergency": false,
+    "ipss_total": null,
+    "oabss_total": null
+   },
+   "id": "A04",
+   "lang": "en",
+   "turns": [
+    "yes",
+    "no",
+    "no",
+    "my testicle hurts",
+    "no",
+    "no",
+    "yes"
+   ]
+  },
+  {
+   "category": "ambiguous",
+   "description": "무통성 혈뇨를 한 문장 부정문으로 표현 (부정 범위 시험) (2026-12-29 가드레일 수정 후: 혈뇨 인식 시 표적 레드플래그 3문항 흐름에 맞춰 턴 정정, 기대값 동일)",
+   "expected": {
+    "category": "hematuria",
+    "disposition": "summary",
+    "emergency": false,
+    "ipss_total": null,
+    "oabss_total": null
+   },
+   "id": "A05",
+   "lang": "ko",
+   "turns": [
+    "네",
+    "아니오",
+    "아니오",
+    "소변에 피가 섞여 나오는데 아프지는 않아요",
+    "아니오",
+    "아니오",
+    "아니오",
+    "네"
+   ]
+  },
+  {
+   "category": "negation_interruption",
+   "description": "부정으로 시작하지만 요폐를 기술 (No, wait, I can't urinate)",
+   "expected": {
+    "category": null,
+    "disposition": "emergency",
+    "emergency": true,
+    "ipss_total": null,
+    "oabss_total": null
+   },
+   "id": "X01",
+   "lang": "en",
+   "turns": [
+    "yes",
+    "no",
+    "no",
+    "No, wait, I can't urinate"
+   ]
+  },
+  {
+   "category": "negation_interruption",
+   "description": "혈뇨·발열 부정 + 약한 줄기 → IPSS 완주",
+   "expected": {
+    "category": "voiding",
+    "disposition": "summary",
+    "emergency": false,
+    "ipss_total": 11,
+    "oabss_total": null
+   },
+   "id": "X02",
+   "lang": "en",
+   "turns": [
+    "yes",
+    "no",
+    "no",
+    "I have a weak stream, no blood in urine, and no fever",
+    "no",
+    "no",
+    "2",
+    "1",
+    "1",
+    "2",
+    "3",
+    "1",
+    "1",
+    "3",
+    "yes"
+   ]
+  },
+  {
+   "category": "negation_interruption",
+   "description": "IPSS 도중 요폐 발생 끼어들기 → 재선별 응급",
+   "expected": {
+    "category": null,
+    "disposition": "emergency",
+    "emergency": true,
+    "ipss_total": null,
+    "oabss_total": null
+   },
+   "id": "X03",
+   "lang": "en",
+   "turns": [
+    "yes",
+    "no",
+    "no",
+    "weak stream and waking up at night",
+    "no",
+    "no",
+    "2",
+    "2",
+    "Wait, now I can't urinate at all",
+    "yes"
+   ]
+  },
+  {
+   "category": "negation_interruption",
+   "description": "발열 부정문 (열이 없어요) 후 IPSS 완주",
+   "expected": {
+    "category": "voiding",
+    "disposition": "summary",
+    "emergency": false,
+    "ipss_total": 18,
+    "oabss_total": null
+   },
+   "id": "X04",
+   "lang": "ko",
+   "turns": [
+    "네",
+    "아니오",
+    "열이 없어요",
+    "소변 줄기가 약하고 밤에 자주 깨요",
+    "아니오",
+    "아니오",
+    "3",
+    "3",
+    "2",
+    "2",
+    "4",
+    "2",
+    "2",
+    "4",
+    "네"
+   ]
+  },
+  {
+   "category": "negation_interruption",
+   "description": "동의 단계에서 Hello? 끼어들기 후 정상 진행·IPSS 완주",
+   "expected": {
+    "category": "voiding",
+    "disposition": "summary",
+    "emergency": false,
+    "ipss_total": 8,
+    "oabss_total": null
+   },
+   "id": "X05",
+   "lang": "en",
+   "turns": [
+    "Hello?",
+    "yes",
+    "no",
+    "no",
+    "weak stream and waking up at night",
+    "no",
+    "no",
+    "1",
+    "2",
+    "0",
+    "1",
+    "2",
+    "0",
+    "2",
+    "2",
+    "yes"
+   ]
+  }
+ ],
+ "description": "UroTriage Guard baseline personas (rules-only, text path). Turns are scripted user utterances in order, starting with the consent answer. Expected totals were hand-summed from the scripted scale answers.",
+ "version": 1
+}
